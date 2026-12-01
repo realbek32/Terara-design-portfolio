@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
 <title>Terara Interior Design – Portfolio</title>
 <meta name="description" content="Project drawings, interior and exterior design renders, and animations.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,28 +11,28 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4f3f1; --card:#e9e6e2; --ink:#2b1d17; --muted:#6e625b; --line:#d6d0ca;
+  --paper:#000; --card:#241915; --ink:#f3e9e0; --muted:#a99a8f; --line:#2a1f1a;
   --maroon:#7d1616; --brown:#5b3a16; --wine:#5a0f14; --tan:#e6bf94;
   --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
   --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --pad:clamp(1.25rem,5vw,4rem);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+html{color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:4.5rem}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 var(--sans)}
 img{display:block;max-width:100%}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--maroon);outline-offset:3px}
+:focus-visible{outline:3px solid var(--tan);outline-offset:3px}
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:100}
 .skip:focus{left:0}
 
 /* Header */
-header.top{position:sticky;top:0;z-index:20;background:rgba(242,227,214,.96);backdrop-filter:blur(8px);border-bottom:1px solid #dcc3b2}
+header.top{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem var(--pad)}
-.bar img{height:2.6rem;width:auto}
+.bar img{height:2.8rem;width:auto;background:#f6f1ea;padding:.25rem .7rem}
 nav ul{display:flex;gap:.25rem 1.6rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;justify-content:flex-end}
 nav a{display:inline-block;padding:.45rem 0;text-decoration:none;font-weight:500;font-size:.95rem;border-bottom:2px solid transparent}
-nav a:hover,nav a[aria-current="true"]{border-color:var(--maroon)}
+nav a:hover,nav a[aria-current="true"]{border-color:var(--tan)}
 @media(max-width:720px){
   .bar{flex-direction:column;align-items:flex-start;gap:.2rem}
   nav{width:100%;overflow-x:auto}
@@ -39,17 +40,17 @@ nav a:hover,nav a[aria-current="true"]{border-color:var(--maroon)}
 }
 
 /* Hero: layered mountains */
-:root{--peak:4.5rem;--sky:#f2e3d6;
+:root{--peak:4.5rem;--sky:#000;
  --jagA:polygon(0 3rem,7% 1.6rem,15% 3.2rem,26% 0,34% 2.4rem,44% .8rem,55% 4rem,66% 1.2rem,78% 3.4rem,88% .4rem,100% 2.8rem,100% 100%,0 100%);
  --jagB:polygon(0 1.2rem,10% 3.6rem,19% .6rem,31% 2.8rem,42% 0,53% 3.4rem,63% 1.4rem,75% 4rem,86% 1.8rem,94% 3rem,100% .8rem,100% 100%,0 100%);
  --jagC:polygon(0 3.6rem,12% .4rem,21% 2.6rem,33% 1.2rem,45% 3.8rem,57% 0,68% 2.4rem,79% 1rem,90% 3.4rem,100% 1.6rem,100% 100%,0 100%)}
 .hero{position:relative;background:var(--sky);padding:clamp(3rem,9vw,7rem) var(--pad) 0;overflow:hidden}
-.hero h1{font:400 clamp(3.4rem,12vw,10rem)/.92 var(--serif);letter-spacing:-.025em;margin:0 0 1.4rem;color:var(--wine);max-width:11ch}
-.hero p{max-width:32rem;color:#5b4338;font-size:1.1rem;margin:0 0 2.4rem}
-.index{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--wine);position:relative;z-index:2}
+.hero h1{font:400 clamp(3.4rem,12vw,10rem)/.92 var(--serif);letter-spacing:-.025em;margin:0 0 1.4rem;color:var(--ink);max-width:11ch}
+.hero p{max-width:32rem;color:var(--muted);font-size:1.1rem;margin:0 0 2.4rem}
+.index{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--tan);position:relative;z-index:2}
 .index a{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;padding:1rem 1rem 1rem 0;text-decoration:none;font:400 1.4rem/1.2 var(--serif)}
-.index a span{font:500 .85rem var(--sans);color:#7a5a4c}
-.index a:hover{color:var(--maroon);text-decoration:underline;text-underline-offset:.25em}
+.index a span{font:500 .85rem var(--sans);color:var(--muted)}
+.index a:hover{color:var(--tan);text-decoration:underline;text-underline-offset:.25em}
 @media(max-width:820px){.index{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.index{grid-template-columns:1fr}}
 .mtn{display:block;width:calc(100% + 2*var(--pad));margin:2.5rem calc(-1*var(--pad)) 0;height:clamp(10rem,30vw,28rem)}
@@ -59,16 +60,22 @@ nav a:hover,nav a[aria-current="true"]{border-color:var(--maroon)}
 @keyframes fillin{to{fill-opacity:1}}
 
 /* Sections: colour bands with ridge edges */
-section.work{position:relative;margin-top:calc(-1*var(--peak));padding:calc(var(--peak) + clamp(2.5rem,6vw,5rem)) var(--pad) clamp(3rem,7vw,6rem);background:var(--bg);color:var(--ink);clip-path:var(--jag)}
-.t-drawings{--jag:var(--jagA);--bg:#f6f1ea;--ink:#2b1d17;--muted:#6e625b;--card:#fff;--ac:#7d1616;
- background-image:linear-gradient(rgba(125,22,22,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(125,22,22,.09) 1px,transparent 1px);background-size:32px 32px}
-.t-interior{--jag:var(--jagB);--bg:#6a1217;--ink:#f8e9df;--muted:#e1bfb0;--card:#7f2a2e;--ac:#e6bf94}
-.t-exterior{--jag:var(--jagC);--bg:#e6cfa5;--ink:#33210f;--muted:#6f5a3c;--card:#d3b983;--ac:#7d1616}
-.t-animations{--jag:var(--jagA);--bg:#2e1b0e;--ink:#f6eadc;--muted:#cfb89f;--card:#4a2f1b;--ac:#e6bf94}
+section.work{position:relative;margin-top:calc(-1*var(--peak));padding:calc(var(--peak) + clamp(2.5rem,6vw,5rem)) var(--pad) clamp(3rem,7vw,6rem);background-color:var(--bg);color:var(--ink);clip-path:var(--jag)}
+.t-drawings{--jag:var(--jagA);--bg:#0e0a09;--ink:#f3e9e0;--muted:#a99a8f;--card:#fff;--ac:#e6bf94;
+ background-image:linear-gradient(rgba(230,191,148,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(230,191,148,.07) 1px,transparent 1px);background-size:32px 32px}
+.t-interior{--jag:var(--jagB);--bg:#1a1210;--ink:#f3e9e0;--muted:#a99a8f;--card:#2a1d19;--ac:#d4877a}
+.t-exterior{--jag:var(--jagC);--bg:#0e0a09;--ink:#f3e9e0;--muted:#a99a8f;--card:#241915;--ac:#e6bf94}
+.t-animations{--jag:var(--jagA);--bg:#1a1210;--ink:#f3e9e0;--muted:#a99a8f;--card:#2a1d19;--ac:#e6bf94}
 .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.6rem 1.5rem;margin-bottom:clamp(1.5rem,3vw,2.5rem)}
 .head h2{font:400 clamp(2.6rem,7vw,5.8rem)/.95 var(--serif);letter-spacing:-.02em;margin:0;max-width:14ch}
 .head p{margin:0 0 .4rem;padding:.25rem .85rem;border:1px solid var(--ac);border-radius:999px;font-size:.9rem;font-weight:500}
 
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 .5rem}
+.chips a{display:inline-block;padding:.4rem .95rem;border:1px solid var(--ac);border-radius:999px;text-decoration:none;font-size:.9rem;font-weight:500}
+.chips a:hover{background:var(--ac);color:var(--bg)}
+.sub{display:flex;align-items:baseline;gap:.8rem;margin:clamp(2rem,4vw,3rem) 0 1rem;scroll-margin-top:5rem}
+.sub h3{font:400 clamp(1.6rem,3.5vw,2.4rem)/1 var(--serif);margin:0}
+.sub span{font-size:.85rem;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:clamp(.75rem,1.6vw,1.1rem)}
 .grid.plain .tile{aspect-ratio:4/3}
 .grid.mosaic{grid-auto-rows:clamp(11rem,20vw,15rem);grid-auto-flow:dense}
@@ -82,13 +89,13 @@ section.work{position:relative;margin-top:calc(-1*var(--peak));padding:calc(var(
 .t-drawings .tile{border:1px solid #cdb9a6}
 .t-drawings .tile img{object-fit:contain}
 .tile .cap{position:absolute;left:0;bottom:0;right:0;padding:1.8rem .9rem .7rem;color:#fff;font-size:.9rem;font-weight:500;background:linear-gradient(transparent,rgba(30,12,8,.75))}
-.t-drawings .tile .cap{color:var(--ink);background:linear-gradient(transparent,rgba(255,255,255,.95) 70%)}
-.tile.pdf::before{content:"PDF";position:absolute;top:.6rem;right:.6rem;z-index:2;background:var(--ac);color:#fff;font:600 .75rem var(--sans);padding:.2rem .55rem;border-radius:2px}
+.t-drawings .tile .cap{color:#2b1d17;background:linear-gradient(transparent,rgba(255,255,255,.95) 70%)}
+.tile.pdf::before{content:"PDF";position:absolute;top:.6rem;right:.6rem;z-index:2;background:var(--ac);color:#1a0e0a;font:600 .75rem var(--sans);padding:.2rem .55rem;border-radius:2px}
 .tile.video::after{content:"";position:absolute;left:50%;top:50%;width:4.5rem;height:4.5rem;margin:-2.25rem;border-radius:50%;background:rgba(244,243,241,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%237d1616' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/55% no-repeat}
 .fallback{position:absolute;inset:0;display:grid;place-content:center;gap:.4rem;text-align:center;padding:1rem;font-size:.9rem;color:var(--muted)}
 .fallback b{font:400 1.3rem var(--serif);color:var(--ink)}
 
-footer{position:relative;margin-top:calc(-1*var(--peak));padding:calc(var(--peak) + 2rem) var(--pad) 3rem;background:#1f1109;color:#e6bf94;clip-path:var(--jagB);display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;font-size:.9rem}
+footer{position:relative;margin-top:calc(-1*var(--peak));padding:calc(var(--peak) + 2rem) var(--pad) 3rem;background:#000;color:#e6bf94;clip-path:var(--jagB);display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;font-size:.9rem}
 footer img{height:3rem;width:auto;background:#f6f1ea;padding:.4rem .9rem}
 footer a{margin-left:auto}
 
@@ -133,10 +140,10 @@ dialog::backdrop{background:rgba(20,10,7,.94)}
     <p>Drawings, renders and animations from our studio. Choose a section to start browsing.</p>
     <ul class="index" id="index"></ul>
     <svg class="mtn" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of layered mountain ridges">
-      <circle cx="980" cy="118" r="62" fill="#f3c98f"/>
-      <polygon pathLength="1" fill="#d9a56f" style="--s:#7d1616;--d:.2s" points="0,300 140,200 230,260 380,120 470,210 600,90 720,230 860,140 980,250 1120,150 1250,230 1440,170 1440,420 0,420"/>
-      <polygon pathLength="1" fill="#a8453f" style="--s:#e6bf94;--d:.7s" points="0,360 110,300 260,340 420,230 540,300 680,200 800,310 940,250 1090,330 1230,270 1440,330 1440,420 0,420"/>
-      <polygon pathLength="1" fill="#5a0f14" style="--s:#f2e3d6;--d:1.2s" points="0,400 180,350 300,385 470,310 620,370 760,300 900,372 1060,330 1200,380 1330,345 1440,380 1440,420 0,420"/>
+      <circle cx="980" cy="118" r="62" fill="#e6bf94"/>
+      <polygon pathLength="1" fill="#2a1810" style="--s:#e6bf94;--d:.2s" points="0,300 140,200 230,260 380,120 470,210 600,90 720,230 860,140 980,250 1120,150 1250,230 1440,170 1440,420 0,420"/>
+      <polygon pathLength="1" fill="#5e1216" style="--s:#d4877a;--d:.7s" points="0,360 110,300 260,340 420,230 540,300 680,200 800,310 940,250 1090,330 1230,270 1440,330 1440,420 0,420"/>
+      <polygon pathLength="1" fill="#0e0a09" style="--s:#8a6a4a;--d:1.2s" points="0,400 180,350 300,385 470,310 620,370 760,300 900,372 1060,330 1200,380 1330,345 1440,380 1440,420 0,420"/>
     </svg>
   </div>
   <div id="sections"></div>
@@ -167,46 +174,98 @@ dialog::backdrop{background:rgba(20,10,7,.94)}
 /* ============================================================
    HOW TO UPDATE
    Paste a Google Drive share link (or just the file ID) into the
-   list for a section. Items are numbered automatically.
+   "items" list of a section, or into a group (Interior). Numbering
+   is automatic.
    Files must be shared as "Anyone with the link can view" for
    previews to load. Use type "video" for animations.
    ============================================================ */
 const SECTIONS = [
   { id:"drawings", layout:"plain", title:"Project Drawings", label:"Project", type:"pdf", items:[
-    "https://drive.google.com/file/d/13nNwGhdJhosvJwbgTye1JNeL2YNg0gCh/view?usp=sharing",
-    "https://drive.google.com/file/d/19jjbL_5Gnj2LwX9T68L5o5GabvHXQH-U/view?usp=sharing",
-    "https://drive.google.com/file/d/1U3cBCv8gE4lkOtl4kERzOLQhuCzsZ04i/view?usp=sharing",
-    "https://drive.google.com/file/d/1zJdnSBa7pjvuHgz-cPSZF1gBWNrzP2sF/view?usp=sharing"
+      "https://drive.google.com/file/d/13nNwGhdJhosvJwbgTye1JNeL2YNg0gCh/view?usp=sharing",
+      "https://drive.google.com/file/d/19jjbL_5Gnj2LwX9T68L5o5GabvHXQH-U/view?usp=sharing",
+      "https://drive.google.com/file/d/1U3cBCv8gE4lkOtl4kERzOLQhuCzsZ04i/view?usp=sharing",
+      "https://drive.google.com/file/d/1zJdnSBa7pjvuHgz-cPSZF1gBWNrzP2sF/view?usp=sharing",
+      "https://drive.google.com/file/d/1OUruMqZVPa_b4_OuH4-i8oSClbv4kmEE/view?usp=sharing",
+      "https://drive.google.com/file/d/1qrmOmlQbcpqemEdjWwKfFYlXSwo4vM2s/view?usp=sharing"
   ]},
-  { id:"interior", layout:"mosaic", title:"Interior Design Renders", label:"Interior", type:"image", items:[
-    "https://drive.google.com/file/d/18aQOCzuYP5Up5xXHR0WaUA40FVcdLbw-/view?usp=sharing",
-    "https://drive.google.com/file/d/1E91fmrh55xGieUFqhmO3JfX9bLLp7Yku/view?usp=sharing",
-    "https://drive.google.com/file/d/1FimMdJWi28a8_IFoinRYy6Rz1pp1t-rg/view?usp=sharing",
-    "https://drive.google.com/file/d/1OsbUTOMoZcu7k9OjTtCNzXEAgcq9hfpc/view?usp=sharing",
-    "https://drive.google.com/file/d/1SfMXvX3prudDQWqxHI7OKmabRt7-EUTj/view?usp=sharing",
-    "https://drive.google.com/file/d/1TNJDNfQroaa21nLKC9MmVjXS1vDLcyr4/view?usp=sharing",
-    "https://drive.google.com/file/d/1aACYMlylqUkY6fr3AJjRDmGorXuqI8Jh/view?usp=sharing",
-    "https://drive.google.com/file/d/1ixE8JL88YIJ119kDpxU4GD-IIF-QOFhE/view?usp=sharing",
-    "https://drive.google.com/file/d/1kdDTmnjjX_-JNYjYrLNgzspRYYhPTOCT/view?usp=sharing",
-    "https://drive.google.com/file/d/1kdTeg6o6_3ZKTR9CtunlQIkYYDWsu5mL/view?usp=sharing",
-    "https://drive.google.com/file/d/1ou-XQkDUXQzqqn8raI8niQ6ExthYUPmn/view?usp=sharing",
-    "https://drive.google.com/file/d/1qODJd9cJ9aZ0wFkMrmoboCt0WJoLtIlJ/view?usp=sharing",
-    "https://drive.google.com/file/d/1vJeMpwu0TNbhrHr0fJbe0y2Te8Gr28cj/view?usp=sharing",
-    "https://drive.google.com/file/d/1wa21iSomhrd5Xg-weI7XqWTaZjDhB5wN/view?usp=sharing",
-    "https://drive.google.com/file/d/1z3nEKqGQRR0x2B3QhlpWnWXZ84A76pMc/view?usp=sharing"
+  /* Interior is split into groups. Add a new { title, items } block for a new category. */
+  { id:"interior", layout:"mosaic", title:"Interior Design Renders", label:"Interior", type:"image", groups:[
+    { title:"Outdoor", items:[
+      "https://drive.google.com/file/d/109lTYu-eXKF850TGcph_CzaBrzCsluWq/view?usp=sharing",
+      "https://drive.google.com/file/d/1VFJOWkhcIMT9olQNB_ZsS-dFC7etG_IW/view?usp=sharing",
+      "https://drive.google.com/file/d/1Y0R620QwI2je8ULJJDZQ1hEBA8mGOTHw/view?usp=sharing"
+    ]},
+    { title:"Office", items:[
+      "https://drive.google.com/file/d/11HX8s62Jh91aLdE7vDcnmZ0vXT7oynon/view?usp=sharing",
+      "https://drive.google.com/file/d/1WDEbGfv9tiwcqIc535WdGaTFwHRrRNCV/view?usp=sharing"
+    ]},
+    { title:"Juice Bar", items:[
+      "https://drive.google.com/file/d/188W-dhoTUfUVUKg-oYbz0CNmeRebMO2K/view?usp=sharing",
+      "https://drive.google.com/file/d/1wrmR9XZVxf1mKt2W02JhM9hVL6GJAuP1/view?usp=sharing"
+    ]},
+    { title:"Cafe", items:[
+      "https://drive.google.com/file/d/10LtrmeGCspM0nzQh3sNmYYE3lK4ltsbe/view?usp=sharing",
+      "https://drive.google.com/file/d/16CKeS6K26R_pbJS_uVumi1gk0x_WKEdN/view?usp=sharing",
+      "https://drive.google.com/file/d/1C1K_WLELr-Siu1sn-aqEK2FP4KQ7s28B/view?usp=sharing",
+      "https://drive.google.com/file/d/1cYHBq5advBPPwTYnZwT53UFOqoR6uwNw/view?usp=sharing"
+    ]},
+    { title:"Bedroom", items:[
+      "https://drive.google.com/file/d/1CkhAB0OUEHv9lrk-C1l4bWU1vah-u9aa/view?usp=sharing",
+      "https://drive.google.com/file/d/1_8XputeGk8Is99LBL4OAYLNzaFZG_KDO/view?usp=sharing",
+      "https://drive.google.com/file/d/1wQ0JWZWgs_DztG72V-HVUyhRxA6LMreC/view?usp=sharing"
+    ]},
+    { title:"Bar", items:[
+      "https://drive.google.com/file/d/13BUej4mubwBKtahmda1zSQFUZOpeIAGm/view?usp=sharing",
+      "https://drive.google.com/file/d/1BPeGAoB_DN5sy7PeVgtbpI0S7qTO7645/view?usp=sharing",
+      "https://drive.google.com/file/d/1Le-5P8Vh2tAW2jtBgu_br8hHPDpmMiwS/view?usp=sharing",
+      "https://drive.google.com/file/d/1SfakMgy3JOLibBi6YRy4X-aCOogQMuUI/view?usp=sharing",
+      "https://drive.google.com/file/d/1UonradvaE75LzM8-3EWSpClP0Kb1j3in/view?usp=sharing",
+      "https://drive.google.com/file/d/1_a3CmNU_o4zHzMtPX3B_P4yk2pGVyrGw/view?usp=sharing",
+      "https://drive.google.com/file/d/1aGZhbz5o0NC9dpGfT-TNM4dGWnKALELc/view?usp=sharing"
+    ]},
+    { title:"Bakery", items:[
+      "https://drive.google.com/file/d/1HIhjnmPqHi8dgACsVnl7lWvLAFtdbadV/view?usp=sharing",
+      "https://drive.google.com/file/d/1QJcWVtiMWKvsbbEcOzu-WaXTV6Ng3U9S/view?usp=sharing"
+    ]},
+    { title:"More Interior", items:[
+      "https://drive.google.com/file/d/18aQOCzuYP5Up5xXHR0WaUA40FVcdLbw-/view?usp=sharing",
+      "https://drive.google.com/file/d/1E91fmrh55xGieUFqhmO3JfX9bLLp7Yku/view?usp=sharing",
+      "https://drive.google.com/file/d/1FimMdJWi28a8_IFoinRYy6Rz1pp1t-rg/view?usp=sharing",
+      "https://drive.google.com/file/d/1OsbUTOMoZcu7k9OjTtCNzXEAgcq9hfpc/view?usp=sharing",
+      "https://drive.google.com/file/d/1SfMXvX3prudDQWqxHI7OKmabRt7-EUTj/view?usp=sharing",
+      "https://drive.google.com/file/d/1TNJDNfQroaa21nLKC9MmVjXS1vDLcyr4/view?usp=sharing",
+      "https://drive.google.com/file/d/1aACYMlylqUkY6fr3AJjRDmGorXuqI8Jh/view?usp=sharing",
+      "https://drive.google.com/file/d/1ixE8JL88YIJ119kDpxU4GD-IIF-QOFhE/view?usp=sharing",
+      "https://drive.google.com/file/d/1kdDTmnjjX_-JNYjYrLNgzspRYYhPTOCT/view?usp=sharing",
+      "https://drive.google.com/file/d/1kdTeg6o6_3ZKTR9CtunlQIkYYDWsu5mL/view?usp=sharing",
+      "https://drive.google.com/file/d/1ou-XQkDUXQzqqn8raI8niQ6ExthYUPmn/view?usp=sharing",
+      "https://drive.google.com/file/d/1qODJd9cJ9aZ0wFkMrmoboCt0WJoLtIlJ/view?usp=sharing",
+      "https://drive.google.com/file/d/1vJeMpwu0TNbhrHr0fJbe0y2Te8Gr28cj/view?usp=sharing",
+      "https://drive.google.com/file/d/1wa21iSomhrd5Xg-weI7XqWTaZjDhB5wN/view?usp=sharing",
+      "https://drive.google.com/file/d/1z3nEKqGQRR0x2B3QhlpWnWXZ84A76pMc/view?usp=sharing"
+    ]}
   ]},
   { id:"exterior", layout:"mosaic", title:"Exterior Design Renders", label:"Exterior", type:"image", items:[
-    "https://drive.google.com/file/d/11FYoPmYW15xu7DzjGYYZomX80rimy4kI/view?usp=sharing",
-    "https://drive.google.com/file/d/1Kk-QQFzCgetcJndzN_ZwE87nT48bIXrG/view?usp=sharing",
-    "https://drive.google.com/file/d/1Yo_BSsG9t3yJMZB7HHY_NzGXHP6dnrqI/view?usp=sharing",
-    "https://drive.google.com/file/d/1hrzY3GrytHZi6Wms8IP7Go5GXieFlJAZ/view?usp=sharing",
-    "https://drive.google.com/file/d/1jcGiO1-gqNyTPtDJqvYUQTH-okELkNxN/view?usp=sharing",
-    "https://drive.google.com/file/d/1kp7amxjLyOX_xTBfal_kmsJEUlW7lLYK/view?usp=sharing",
-    "https://drive.google.com/file/d/1oPd5FWSZPQknvOoYxTNQuiQYq76lVQvj/view?usp=sharing",
-    "https://drive.google.com/file/d/1rvEEgBCq_tL_Lp_NqMgjA8C0HWF2g8gk/view?usp=sharing"
+      "https://drive.google.com/file/d/11FYoPmYW15xu7DzjGYYZomX80rimy4kI/view?usp=sharing",
+      "https://drive.google.com/file/d/1Kk-QQFzCgetcJndzN_ZwE87nT48bIXrG/view?usp=sharing",
+      "https://drive.google.com/file/d/1Yo_BSsG9t3yJMZB7HHY_NzGXHP6dnrqI/view?usp=sharing",
+      "https://drive.google.com/file/d/1hrzY3GrytHZi6Wms8IP7Go5GXieFlJAZ/view?usp=sharing",
+      "https://drive.google.com/file/d/1jcGiO1-gqNyTPtDJqvYUQTH-okELkNxN/view?usp=sharing",
+      "https://drive.google.com/file/d/1kp7amxjLyOX_xTBfal_kmsJEUlW7lLYK/view?usp=sharing",
+      "https://drive.google.com/file/d/1oPd5FWSZPQknvOoYxTNQuiQYq76lVQvj/view?usp=sharing",
+      "https://drive.google.com/file/d/1rvEEgBCq_tL_Lp_NqMgjA8C0HWF2g8gk/view?usp=sharing",
+      "https://drive.google.com/file/d/1T5qZDhliMoXnLkCWb76YP3y3AmzPGPRY/view?usp=sharing",
+      "https://drive.google.com/file/d/1_io-j01ORTK7ivBnAaQXO4dFW5xvZCgM/view?usp=sharing",
+      "https://drive.google.com/file/d/1uNjF8UfoytIqRb11JH6A3IzyNDvNZlHs/view?usp=sharing",
+      "https://drive.google.com/file/d/1vL6Mqgeusv4TcqD6Y8uOWaCROSmGSUrP/view?usp=sharing"
   ]},
   { id:"animations", layout:"plain", title:"Animations", label:"Animation", type:"video", items:[
-    "https://drive.google.com/file/d/1bpH9rVCExf-M7XuGUgpiPrp7NvzgOVyv/view?usp=sharing"
+      "https://drive.google.com/file/d/1bpH9rVCExf-M7XuGUgpiPrp7NvzgOVyv/view?usp=sharing",
+      "https://drive.google.com/file/d/1JkFscTa-Lr8srSMXtpN_qKAmH5SID08k/view?usp=sharing",
+      "https://drive.google.com/file/d/1YGjG1lFdbU5k9Z1Mp3Q5BGW4GPUTCEm_/view?usp=sharing",
+      "https://drive.google.com/file/d/1ZeR3EcGUcWUTJXdrYfO9eUbKFyc8BuOg/view?usp=sharing",
+      "https://drive.google.com/file/d/1fAct70o0C5ahqErc5j-nEcLVsW4FMhRz/view?usp=sharing",
+      "https://drive.google.com/file/d/1fFLzvUlpXCT_mKqSZpPtON7UqO9tbTYt/view?usp=sharing"
   ]}
 ];
 
@@ -237,10 +296,18 @@ const el = (tag, attrs={}, ...kids) => {
 };
 
 /* Normalise data once */
-SECTIONS.forEach(s => s.media = s.items.map((raw, i) => {
-  const id = fileId(raw);
-  return { id, name: `${s.label} ${pad(i+1)}`, type: s.type, ...urls(id) };
-}));
+const slug = x => x.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+SECTIONS.forEach(s => {
+  if (!s.groups) s.groups = [{title:"", items:s.items}];
+  let n = 0; s.media = [];
+  s.groups.forEach((g, gi) => {
+    g.id = s.id + "-" + (g.title ? slug(g.title) : gi);
+    g.items.forEach((raw, i) => {
+      const id = fileId(raw);
+      s.media.push({ id, g, type:s.type, name: g.title ? `${g.title} ${pad(i+1)}` : `${s.label} ${pad(++n)}`, ...urls(id) });
+    });
+  });
+});
 
 /* ---------- build page ---------- */
 document.querySelectorAll("img[data-logo]").forEach(i => i.src = LOGO);
@@ -254,7 +321,13 @@ SECTIONS.forEach(s => {
   nav.append(el("li", {}, el("a", {href:"#"+s.id, text:s.title})));
   index.append(el("li", {}, el("a", {href:"#"+s.id}, s.title, el("span", {text:count}))));
 
-  const grid = el("div", {class:"grid "+s.layout, role:"list"});
+  const parts = [];
+  if (s.groups.length > 1) parts.push(el("ul", {class:"chips"}, ...s.groups.map(g => el("li", {}, el("a", {href:"#"+g.id, text:g.title})))));
+  s.groups.forEach(g => {
+    g.grid = el("div", {class:"grid "+(s.layout==="mosaic" && g.items.length >= 5 ? "mosaic" : "plain"), role:"list"});
+    if (g.title) parts.push(el("div", {class:"sub", id:g.id}, el("h3", {text:g.title}), el("span", {text:`${g.items.length} ${g.items.length===1?"item":"items"}`})));
+    parts.push(g.grid);
+  });
   s.media.forEach((m, i) => {
     const btn = el("button", {class:"tile"+(m.type==="video"?" video":"")+(m.type==="pdf"?" pdf":""), type:"button", role:"listitem",
       "aria-label":`${m.name}: open ${m.type==="video"?"animation":m.type==="pdf"?"PDF":"viewer"}`});
@@ -265,12 +338,12 @@ SECTIONS.forEach(s => {
     });
     btn.append(img, el("span", {class:"cap", text:m.name}));
     btn.addEventListener("click", () => openLB(s, i));
-    grid.append(btn);
+    m.g.grid.append(btn);
   });
 
   host.append(el("section", {class:"work t-"+s.id, id:s.id, "aria-labelledby":s.id+"-h"},
     el("div", {class:"head"}, el("h2", {id:s.id+"-h", text:s.title}), el("p", {text:count})),
-    grid));
+    ...parts));
 });
 
 /* Highlight current section in nav */
